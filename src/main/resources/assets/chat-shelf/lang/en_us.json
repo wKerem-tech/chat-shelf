@@ -1,0 +1,14 @@
+{
+  "key.category.chat-shelf.main": "Chat Shelf",
+  "key.chat-shelf.open": "Open the shelf",
+  "chat-shelf.title": "Chat Shelf",
+  "chat-shelf.search": "Search messages...",
+  "chat-shelf.empty": "No messages found.",
+  "chat-shelf.copied": "Copied",
+  "chat-shelf.only": "Only pings",
+  "chat-shelf.all": "All messages",
+  "chat-shelf.watch": "Ping me",
+  "chat-shelf.unwatch": "Stop pinging",
+  "chat-shelf.watching": "Also pings for: %s",
+  "chat-shelf.copy": "click to copy"
+}

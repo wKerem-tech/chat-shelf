@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "chat-shelf",
+  "version": "${version}",
+  "name": "Chat Shelf",
+  "description": "Search old chat, copy a message with one click, and get a ping when somebody says your name.",
+  "authors": [
+    "wKerem-tech"
+  ],
+  "contact": {
+    "homepage": "https://github.com/wKerem-tech/chat-shelf",
+    "sources": "https://github.com/wKerem-tech/chat-shelf",
+    "issues": "https://github.com/wKerem-tech/chat-shelf/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/chat-shelf/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.wkeremtech.chatshelf.ChatShelf"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "key.category.chat-shelf.main": "Sohbet Rafı",
+  "key.chat-shelf.open": "Rafı aç",
+  "chat-shelf.title": "Sohbet Rafı",
+  "chat-shelf.search": "Mesajlarda ara...",
+  "chat-shelf.empty": "Mesaj bulunamadı.",
+  "chat-shelf.copied": "Kopyalandı",
+  "chat-shelf.only": "Sadece pingler",
+  "chat-shelf.all": "Tüm mesajlar",
+  "chat-shelf.watch": "Beni uyar",
+  "chat-shelf.unwatch": "Uyarmayı bırak",
+  "chat-shelf.watching": "Şunlarda da uyarır: %s",
+  "chat-shelf.copy": "kopyalamak için tıkla"
+}

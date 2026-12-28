@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "chat-shelf-test",
+  "version": "1.0.0",
+  "name": "Chat Shelf play test",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "io.github.wkeremtech.chatshelf.test.PlayTest"
+    ]
+  },
+  "depends": {
+    "chat-shelf": "*"
+  }
+}
