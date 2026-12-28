@@ -51,9 +51,12 @@ public final class ShelfScreen extends ListScreen {
             // The second line shows the rest of a long message.
             String text = line.text.replace('\n', ' ');
             String first = font.plainSubstrByWidth(text, 280);
+            // Break between words where there is a gap to break at.
+            int gap = first.lastIndexOf(' ');
+            if (first.length() < text.length() && gap > 20) first = first.substring(0, gap);
             MutableComponent detail = Component.literal((line.when > dayAgo ? today : before).format(new Date(line.when)) + "  ");
             if (line == copied) detail.append(Component.translatable("chat-shelf.copied").withColor(0x7CE06A));
-            else detail.append(text.substring(first.length()));
+            else detail.append(text.substring(first.length()).strip());
             rows.add(new Row(line.ping ? new ItemStack(Items.BELL) : ItemStack.EMPTY, Component.literal(first), detail, () -> {
                 minecraft.keyboardHandler.setClipboard(line.text);
                 copied = line;

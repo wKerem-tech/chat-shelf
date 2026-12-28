@@ -4,6 +4,8 @@
 
 Search old chat, copy a message with one click, and get a ping when somebody says your name.
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 
 - Keeps the last 500 messages of every world and server, also after you restart the game.
